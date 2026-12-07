@@ -69,5 +69,14 @@ export const medications : Medication[] = [
         rems_fhir_base_url: env.get('REMS_ADMIN_1_FHIR_URL').asString(),
         rems_approval_date: "20260716",
         rems_modification_date: "20260716"
-    } 
+    }, {
+        brand_name: "SPRAVATO",
+        generic_name: "ESKETAMINE HYDROCHLORIDE",
+        package_ndc: "50458-028-00",
+        rems_administrator: "REMS Prototype Admin 1",
+        rems_cds_endpoint: env.get('REMS_ADMIN_1_CDS_URL').asString(),
+        rems_fhir_base_url: env.get('REMS_ADMIN_1_FHIR_URL').asString(),
+        rems_approval_date: "20190305",
+        rems_modification_date: "20260624"
+    }
 ];
